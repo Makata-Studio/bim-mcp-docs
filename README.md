@@ -14,7 +14,7 @@ https://bim-mcp.vercel.app/mcp
 claude mcp add --transport http --scope user bim https://bim-mcp.vercel.app/mcp
 ```
 
-**Claude Desktop / Cursor / Windsurf**
+**Claude Desktop, Cursor, Windsurf, and other MCP clients**
 
 Search "Bim" in the Connectors directory, or add the server URL manually.
 
