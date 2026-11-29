@@ -1,17 +1,17 @@
 # Bim MCP Server
 
-Connect your AI agent to [Bim](https://bim-mcp.vercel.app) — the web design-review tool. Read feedback threads, post comments, resolve issues, and check deployments directly from your agent.
+Connect your AI agent to [Bim](https://usebim.app) — the web design-review tool. Read feedback threads, post comments, resolve issues, and check deployments directly from your agent.
 
 ## Connect
 
 **Server URL**
 ```
-https://bim-mcp.vercel.app/mcp
+https://mcp.usebim.app/mcp
 ```
 
 **Claude Code**
 ```bash
-claude mcp add --transport http --scope user bim https://bim-mcp.vercel.app/mcp
+claude mcp add --transport http --scope user bim https://mcp.usebim.app/mcp
 ```
 
 **Claude Desktop, Cursor, Windsurf, and other MCP clients**
@@ -33,5 +33,6 @@ For clients that don't support MCP OAuth, generate a Personal Access Token in Bi
 
 ## Links
 
-- [Bim](https://bim-mcp.vercel.app)
+- [Bim](https://usebim.app)
+- [Connect guide](https://usebim.app/connect/)
 - [MCP Registry listing](https://registry.modelcontextprotocol.io)
